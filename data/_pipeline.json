@@ -1,0 +1,41 @@
+{
+  "generated_at": "2027-01-02T07:14:40.666084+00:00",
+  "rows": {
+    "5m": 435267,
+    "15m": 165316
+  },
+  "partitions": 196,
+  "quarantine_total": 39033,
+  "seeded_rows_total": 183201,
+  "canary_fields": [
+    "event.cumulativeMarkets",
+    "event.deployingTimestamp",
+    "event.estimateValue",
+    "event.gmpChartMode",
+    "event.sortBy",
+    "event_metadata.chainlinkDailyIndexPair",
+    "event_metadata.context_requires_regen",
+    "event_metadata.finalPriceTimestamp",
+    "event_metadata.pendingPriceToBeat",
+    "event_metadata.priceToBeatTimestamp",
+    "market.clobRewards",
+    "market.fallbackResolutionType",
+    "market.gameStartTime",
+    "market.groupItemTitle",
+    "market.onchainEventId",
+    "market.oneMonthPriceChange",
+    "market.oneWeekPriceChange",
+    "market.oneYearPriceChange",
+    "market.positionIds",
+    "market.requestId",
+    "market.resolutionMechanism",
+    "market.resolutionStatus",
+    "market.submitted_by",
+    "market.tradingEligible",
+    "market.volume1moAmm",
+    "market.volume1wkAmm",
+    "market.volume1yrAmm",
+    "market.volume24hrAmm",
+    "market.volumeAmm"
+  ]
+}
